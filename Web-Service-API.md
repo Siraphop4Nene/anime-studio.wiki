@@ -9,7 +9,6 @@ status code:
 404 Page not found   
 405 Request not support  
 409 Request have conflict with data   
-415 Request reject because unsupported format of data
 
 ## HTTP methods
  - GET /api/anime/ -> Return all data 
